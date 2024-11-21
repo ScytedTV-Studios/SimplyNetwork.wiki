@@ -1,0 +1,3 @@
+Welcome to the SimplyNetwork wiki!
+
+This will be slowly developed *eventually*...
