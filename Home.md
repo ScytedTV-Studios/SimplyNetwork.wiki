@@ -3,6 +3,8 @@ Welcome to the SimplyNetwork wiki!
 > [!NOTE]  
 > The Wiki is still in development, so not all information is available yet.
 
-## Game Updates
+## Helpful Pages
 
-- [Parkour](wiki/Updates)
+- [Updates](wiki/Updates)
+- [Chat Commands](wiki/Commands)
+- [Cosmetics](wiki/Cosmetics)
