@@ -1,2 +1,2 @@
-- [Roles](wiki/Roles)
-- [Titles](wiki/Titles)
+- [Roles](/Roles)
+- [Titles](/Titles)
