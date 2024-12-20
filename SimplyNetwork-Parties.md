@@ -4,7 +4,7 @@ Our Parties add-on allows users and server staff to create and manage parties ea
 
 **Commands:**
 - [!party create]()
-- [!oarty leave]()
+- [!party leave]()
 - [!party invite]()
 - [!party accept]()
 - [!party transfer]()
