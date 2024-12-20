@@ -11,4 +11,7 @@
 - [v1.0.0](wiki/parkour-v1.0.0) <sup>Major Release</sup>
 - [v1.0.1](wiki/parkour-v1.0.1) <sup>Hot Fix</sup>
 
-The background color is `#ffffff` for light mode and `#000000` for dark mode.
+
+1. First list item
+   - First nested list item
+     - Second nested list item
