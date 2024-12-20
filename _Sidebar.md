@@ -1,1 +1,1 @@
-Get information on the inner workings of the SimplyNetwork Minecraft Bedrock server (although technically it's not a server, but we don't talk about that).
+Get information on the inner workings of the SimplyNetwork Minecraft Bedrock server.
