@@ -19,3 +19,4 @@ The following titles are not currently obtainable:
 <span style="color:#"></span> - <br>
 
 <span style="color:blue">This text is blue</span>
+$${\color{red}Red}$$
