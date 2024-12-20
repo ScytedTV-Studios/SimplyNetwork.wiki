@@ -5,4 +5,4 @@ Welcome to the SimplyNetwork wiki!
 
 ## Game Updates
 
-- [Parkour](wiki/Updates/Updates.md)
+- [Parkour](wiki/Updates)
