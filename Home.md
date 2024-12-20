@@ -5,6 +5,6 @@ Welcome to the SimplyNetwork wiki!
 
 ## Helpful Pages
 
-- [Updates](wiki/Updates)
-- [Chat Commands](wiki/Commands)
-- [Cosmetics](wiki/Cosmetics)
+- [Updates](./Updates)
+- [Chat Commands](./Commands)
+- [Cosmetics](./Cosmetics)
