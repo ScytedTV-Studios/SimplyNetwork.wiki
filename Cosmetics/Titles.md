@@ -19,6 +19,7 @@ Titles that can be unlocked by playing Parkour:
 [9] **Parkour Champion** - Awared for reaching Level 10.<br>
 [10] **Warden's Pit** - Obtained by falling into the Warden's Pit.<br>
 [15] **Round And Round** - Awarded for restarting "Spiral 1".<br>
+[16] **Berry Fun** - Obtained by finding a secret area in "Spiral 1".<br>
 
 ## Unobtainable Titles
 
