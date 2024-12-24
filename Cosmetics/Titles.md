@@ -10,6 +10,7 @@ The following Titles can be unlocked:
 [12] **The Runner** - Awarded for completing the hub parkour.<br>
 [13] **Beta Tester** - Awarded for reaching Server Level 1 during public beta.<br>
 [14] **Bug Squasher** - Obtained by reporting an un-reported bug.<br>
+[17] **CHRISTMAS 2024** - Obtained by joining the server on the days surrounding Christmas Day.<br>
 
 Titles that can be unlocked by playing Parkour:
 
